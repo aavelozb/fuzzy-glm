@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "fglm: possibilistic fuzzy GLM for fMRI (Python package and SPM12 toolbox)"
+version: 1.1.0
+license: MIT
+authors:
+  - family-names: Veloz
+    given-names: Alejandro
+    affiliation: "Universidad de Valparaíso"
+preferred-citation:
+  type: article
+  title: "Fuzzy Hemodynamic Response Functions From Lagrange Multiplier Tests of Model Misspecification"
+  journal: "IEEE Transactions on Fuzzy Systems"
+  status: submitted
+  authors:
+    - {family-names: Veloz, given-names: Alejandro}
+    - {family-names: Chalco-Cano, given-names: Yurilev}
+    - {family-names: El-Deredy, given-names: Wael}
+    - {family-names: Chabert, given-names: Steren}
+    - {family-names: Weinstein, given-names: Alejandro}
+    - {family-names: Moraga, given-names: Claudio}
+    - {family-names: Allende, given-names: Héctor}
+    - {family-names: Valdés-Sosa, given-names: Pedro A.}

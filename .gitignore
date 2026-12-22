@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.DS_Store
+*.asv
+*.nii
+*.nii.gz
+!spm/FuzzyGLM/tests/*.mat
+octave-workspace
